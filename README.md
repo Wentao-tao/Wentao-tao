@@ -45,11 +45,11 @@ Full-stack software engineer based in **Melbourne, Australia** 🇦🇺 — buil
 
 - 📱 **[Ogmo](https://ogmo.app)** — Live captioning iOS app for Deaf and Hard-of-Hearing students, ADHD learners, and ESL students. Live on App Store. SwiftUI · MVVM · Gemini API · Firebase. → [App Store](https://apps.apple.com/au/app/ogmo-live-class-captions/id6755096384)
 
-- 🎮 **[Dota 2 Post-Game Analyzer](https://github.com/Wentao-tao/Dota2-Post-Game-Analyzer)** — AI-powered iOS app providing personalized post-game feedback. Built at Apple Developer Academy.
+- 🎮 **[Dota 2 Post-Game Analyzer](https://github.com/Wentao-tao/Dota2-Post-Game-Analyzer)** — AI-powered iOS app providing personalized post-game feedback. Built at Apple Developer Academy. SwiftUI · OpenAI GPT-4o · OpenDota API.
 
-- 🏥 **Pet Clinic Management System** — Full-stack online clinic platform with Spring Boot, MySQL, Docker, and AWS. Led 5-person Agile team as Tech Lead. *(coming soon)*
+- 🏥 **[Pet Clinic Management System](https://github.com/Wentao-tao/pet-clinic-management)** — Full-stack online clinic platform. Led 6-person Agile team as Tech Lead. Spring Boot · MySQL · Docker · AWS · GitHub Actions CI/CD.
 
-- 🎬 **Movie Discussion Forum** — Full-stack React + Express + Sequelize forum with user comments and movie browsing. *(coming soon)*
+- 🎬 **[Movie Discussion Forum](https://github.com/Wentao-tao/movie-forum)** — Full-stack movie discussion platform with secure Argon2 authentication. React 18 · Express · Sequelize · MySQL.
 
 ---
 
